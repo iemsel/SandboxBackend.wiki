@@ -1,9 +1,105 @@
-# Date of the standup
+# Stand-up 1.10.2025
 ## Attendance:
-- to be filled-
+- Everyone present
 
 Absent: 
-- if any absent-
+- -
 
 ## Discussed:
-Name -> how their work is going -> task for today -> do they have blockers/problems
+Discussed the poster creation. Started needed arguments and parts for it. Decided on using Canva and working on the poster on it. The other part of the meeting was getting the needed desk research information, which Dimitar helped with very much and shared his findings with the team. The poster is ready
+
+***
+
+# Stand-up 3.10.2025
+## Attendance:
+- Everyone present
+
+Absent: 
+- -
+
+## Discussed:
+With the poster being ready from the previous meeting, everyone sat down to write the script for the poster presentation. We had a discussion and decided who will say which part.
+1. Introduction - Iulia
+2. Problem - Dimitar
+3. Goal - Sanne
+4. Stakeholders - Naimi
+5. Context - Jakub
+. Conclusion - Alexander
+
+***
+
+# Stand-up 6.10.2025
+## Attendance:
+- Everyone present
+
+Absent: 
+- -
+
+## Discussed:
+Day 1/3 for Monday's section in the Sprint book
+Decided Roles:
+Facilitator - Alexander
+Trouble makes - Jakub
+Decider - Sanne
+
+Stated and wrote down the opportunities and problems so far. The sticky notes were sorted in 8 categories. Team bonding and conclusion with stating our own main problem currently:
+- Delivering a product that keeps the attention of the children and teaches them
+
+***
+
+# Stand-up 8.10.2025
+## Attendance:
+- Everyone present / Naimi and Sanne school visit at 11:00
+
+Absent: 
+- -
+
+## Discussed:
+A tool to make the teacher's life easier and give them the ability to work more with the kids themselves.
+Adjusting the goal according to the new tool. Continue mapping the current ideas to three categories:
+- Teachers
+- Kids
+- Parents
+
+***
+
+# Stand-up 20.10.2025
+## Attendance:
+- Everyone present
+
+Absent: 
+- -
+
+## Discussed:
+Beginning Tuesday from the Sprint book.
+Everyone begins their personal sketch and prepare them for a short 3 minute demo presentation with the team. A lecturer stated that our idea is good, because making something very broad doesn't necessarily mean it's interesting. Finished initial sketches and crazy 8s.
+
+***
+
+# Stand-up 21.10.2025
+## Attendance:
+- Iulia, Naimi, Sanne, Jakub, Alexander
+
+Absent: 
+- Dimitar not feeling well
+
+## Discussed:
+Doing the art museum for Wednesday, everyone votes for their favourite ideas from the whiteboard. Then we do the speed critique and vote to choose the final solutions. Writing every idea that is chosen in one place, before story boarding.
+
+***
+
+# Stand-up 22.10.2025
+## Attendance:
+- Everyone present
+
+Absent: 
+- -
+
+## Discussed:
+Starting to work on the prototype. Make a template of how the pages should look, based on the story board. Working with Figma and Vercel to create the working prototype of Thursday's demo.
+### Feedback from classmates:
+- Good looking, understandable, clear, popular is good to have as a category 
+### Tips:
+- Add a search function
+
+***
