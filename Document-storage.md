@@ -8,6 +8,12 @@
 ## Design Document
 [Team Sandbox Design document.pdf](https://github.com/user-attachments/files/23935832/Team.Sandbox.Design.document.pdf)
 
+## Sprint 1 Report
+[Sprint 1 Report.pdf](https://github.com/user-attachments/files/23935938/Sprint.1.Report.pdf)
+
+## Branching Model
+[Branching model.pdf](https://github.com/user-attachments/files/23935950/Branching.model.pdf)
+
 ## Project Poster
 <img width="500" alt="Team Sandbox Poster" src="https://github.com/user-attachments/assets/86abf5b9-1ad2-4732-b7af-e1ade2eb9c06" />
 
