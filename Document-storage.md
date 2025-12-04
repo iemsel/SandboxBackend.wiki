@@ -9,7 +9,7 @@
 [Team Sandbox Design document.pdf](https://github.com/user-attachments/files/23935832/Team.Sandbox.Design.document.pdf)
 
 ## Project Poster
-<img width="200" alt="Team Sandbox Poster" src="https://github.com/user-attachments/assets/86abf5b9-1ad2-4732-b7af-e1ade2eb9c06" />
+<img width="500" alt="Team Sandbox Poster" src="https://github.com/user-attachments/assets/86abf5b9-1ad2-4732-b7af-e1ade2eb9c06" />
 
 
 # Retros:
