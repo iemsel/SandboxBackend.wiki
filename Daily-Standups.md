@@ -119,4 +119,6 @@ The database is done. The main goal for this week is completing the CIN side of 
 - Sanne establish the branching model
 - Naimi make 90+ user stories
 
+The feedback session is on Friday 28.11 at 11:30, room GW402.
+Outlook event is created so everyone keeps track of it.
 ***
