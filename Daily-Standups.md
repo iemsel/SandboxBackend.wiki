@@ -3,7 +3,7 @@
 - Everyone present
 
 Absent: 
-- -
+-
 
 ## Discussed:
 Discussed the poster creation. Started needed arguments and parts for it. Decided on using Canva and working on the poster on it. The other part of the meeting was getting the needed desk research information, which Dimitar helped with very much and shared his findings with the team. The poster is ready
@@ -15,7 +15,7 @@ Discussed the poster creation. Started needed arguments and parts for it. Decide
 - Everyone present
 
 Absent: 
-- -
+-
 
 ## Discussed:
 With the poster being ready from the previous meeting, everyone sat down to write the script for the poster presentation. We had a discussion and decided who will say which part.
@@ -33,7 +33,7 @@ With the poster being ready from the previous meeting, everyone sat down to writ
 - Everyone present
 
 Absent: 
-- -
+-
 
 ## Discussed:
 Day 1/3 for Monday's section in the Sprint book
@@ -52,7 +52,7 @@ Stated and wrote down the opportunities and problems so far. The sticky notes we
 - Everyone present / Naimi and Sanne school visit at 11:00
 
 Absent: 
-- -
+-
 
 ## Discussed:
 A tool to make the teacher's life easier and give them the ability to work more with the kids themselves.
@@ -68,7 +68,7 @@ Adjusting the goal according to the new tool. Continue mapping the current ideas
 - Everyone present
 
 Absent: 
-- -
+-
 
 ## Discussed:
 Beginning Tuesday from the Sprint book.
@@ -93,7 +93,7 @@ Doing the art museum for Wednesday, everyone votes for their favourite ideas fro
 - Everyone present
 
 Absent: 
-- -
+-
 
 ## Discussed:
 Starting to work on the prototype. Make a template of how the pages should look, based on the story board. Working with Figma and Vercel to create the working prototype of Thursday's demo.
