@@ -3,7 +3,8 @@
 
 
 ## UVE Portfolio
-https://docs.google.com/document/d/1u3ijjAg2toZGHj-wwDgXUXKO4pGcVDrmQooHYgvlNlI/edit?usp=sharing
+[Team Sandbox Portfolio.pdf](https://github.com/user-attachments/files/23935793/Team.Sandbox.Portfolio.pdf)
+
 
 ## 
 
