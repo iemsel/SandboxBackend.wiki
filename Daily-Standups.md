@@ -1,6 +1,7 @@
 # Date of the standup
 ## Attendance:
 - to be filled-
+
 Absent: 
 - if any absent-
 
