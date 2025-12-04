@@ -103,3 +103,20 @@ Starting to work on the prototype. Make a template of how the pages should look,
 - Add a search function
 
 ***
+
+# Stand-up 24.11.2025
+## Attendance:
+- Everyone present
+
+Absent: 
+-
+
+## Discussed:
+The database is done. The main goal for this week is completing the CIN side of the GitHub repositories. The tasks were distributed as follows:
+- Jakub set up the docker file
+- Jakub + Dimitar set up the pipeline, vendor github actions, configuration file and make sure it runs every commit + notification for fail
+- Alexander add ESLint, Prettier and other needed checks to ensure proper Software Quality
+- Sanne establish the branching model
+- Naimi make 90+ user stories
+
+***
