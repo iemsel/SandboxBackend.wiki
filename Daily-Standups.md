@@ -122,3 +122,20 @@ The database is done. The main goal for this week is completing the CIN side of 
 The feedback session is on Friday 28.11 at 11:30, room GW402.
 Outlook event is created so everyone keeps track of it.
 ***
+
+# Stand-up 05.12.2025
+## Attendance:
+- Everyone present
+
+Absent: 
+-
+
+## Discussed:
+Check on how everyone is doing with their tasks and resolve blockers if any.
+Alexander - completed the GitHub Wiki, with stand-ups, documents, sprint planning and everything else regarding the tracker position.
+Jakub - finished the pipeline and added a Discord webhook that notifies us if any fails occur with the main and develop/main branches. Received good feedback from teammates regarding the implementation and look of the Frontend idea show page.
+Sanne - almost finished with the planning page.
+Iulia - has to finish the dummy data implementation with deadline Tuesday 09.12, because other parts rely on the dummy data being passed.
+Dimitar - finished the microservices. Ensured the table structure is correct, which proved very helpful since we managed to add more needed parameters to the table
+
+***
