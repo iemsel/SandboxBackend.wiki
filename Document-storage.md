@@ -24,7 +24,7 @@
 
 
 ## Retros:
-###12.12.2025
+12.12.2025
 
 Sanne
 - STOP waiting others to finish their parts, wait until you move one
