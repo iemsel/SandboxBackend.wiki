@@ -23,9 +23,9 @@
 ## Retros:
 12.12.2025
 Sanne
-STOP waiting others to finish their parts, wait until you move one
-START speaking up when there is a blocker
-KEEP in track of the things in the backlog
+- STOP waiting others to finish their parts, wait until you move one
+- START speaking up when there is a blocker
+- KEEP in track of the things in the backlog
 
 Dimitar
 STOP
