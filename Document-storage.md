@@ -24,6 +24,43 @@
 
 
 ## Retros:
+28.11.2025
+
+Sanne
+- STOP waiting on others before progressing your own tasks
+- START flagging blockers immediately when they appear
+- KEEP maintaining visibility of backlog priorities
+
+Dimitar
+- STOP working on tasks without early alignment
+- START asking for feedback sooner and clearly explaining task goals
+- KEEP fixing issues quickly as they arise
+
+Jakub
+- STOP picking up too many tasks at the same time
+- START committing changes more frequently and syncing with the backlog
+- KEEP communicating openly with the group
+
+Alexander
+- STOP hesitating to take ownership of tasks
+- START picking up more sprint tasks proactively
+- KEEP taking clear notes during meetings and demos
+
+Naimi
+- STOP coding late outside of your available hours
+- START updating the backlog consistently during the sprint
+- KEEP sharing progress regularly with the team
+
+Iulia
+- STOP staying passive during the sprint
+- START contributing actively to team tasks and discussions
+- KEEP providing regular updates to the team
+
+Team
+- STOP letting blockers stay unresolved for too long - Naimi
+- START addressing issues early and supporting each other proactively - Sanne
+- KEEP the backlog organised and communication transparent - Jakub
+
 12.12.2025
 
 Sanne
@@ -57,7 +94,42 @@ Iulia
 - KEEP on updating on the team
 
 Team
-- KEEP the backlog organised Naimi
-- KEEP doing internal demo sessions Jakub
-- STOP being silent in the meetings Jakub 
+- KEEP the backlog organised - Naimi
+- KEEP doing internal demo sessions - Jakub
+- STOP being silent in the meetings - Jakub 
 
+9.1.2026
+Sanne
+- STOP taking on coordination tasks that distract from your own work
+- START setting clearer expectations when collaborating with others
+- KEEP being proactive in identifying risks early
+
+Dimitar
+- STOP diving into implementation without confirming requirements
+- START sharing progress updates more frequently during the sprint
+- KEEP responding quickly when issues are reported
+
+Jakub
+- STOP delaying commits until tasks are “fully finished”
+- START breaking work into smaller, trackable pieces
+- KEEP facilitating discussions and helping unblock the team
+
+Alexander
+- STOP waiting until late in the sprint to pick up new work
+- START engaging more during planning and refinement sessions
+- KEEP preparing well-structured demo material
+
+Naimi
+- STOP focusing too much on individual tasks in isolation
+- START syncing more often with the team on progress and priorities
+- KEEP maintaining a clear and well-structured backlog
+
+Iulia
+- STOP hesitating to ask for clarification when tasks are unclear
+- START taking ownership of assigned tasks earlier in the sprint
+- KEEP improving consistency in communication
+
+Team
+- STOP carrying over unfinished work without clear action plans - Alexander
+- START validating sprint goals and scope more carefully at planning - Naimi
+- KEEP supporting each other and maintaining a positive team atmosphere - Dimitar
